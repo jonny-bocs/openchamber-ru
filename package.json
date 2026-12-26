@@ -14,7 +14,6 @@
     "icon": "global-line",
     "contributes": {
       "panel": {
-        "id": "openchamber-ru",
         "entry": "panel/index.html"
       },
       "service": {
